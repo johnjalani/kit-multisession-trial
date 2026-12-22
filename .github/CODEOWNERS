@@ -1,0 +1,12 @@
+# Trial for the PR-gated multi-session workflow (RFC-0040).
+# Normal code (src/Trial.App/, tests/) has no owner: a PR that changes only that may auto-merge into develop.
+# Owned paths: a PR that changes them waits for the code owner.
+/.github/              @johnjalani
+/.claude/              @johnjalani
+/AGENTS.md             @johnjalani
+/BUSINESS_RULE.md      @johnjalani
+/ARCHITECTURE.md       @johnjalani
+/docs/adr/             @johnjalani
+/docs/product/PRDs/    @johnjalani
+/docs/agents/modules/  @johnjalani
+/src/Trial.Payments/   @johnjalani
